@@ -1,0 +1,29 @@
+{
+  "name": "apps66-mcp",
+  "version": "1.0.0",
+  "description": "Stdio-to-Streamable-HTTP bridge and Official MCP Registry manifest for Apps66 read-only file & media inspection tools.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apps66-mcp": "./bin/apps66-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://apps66.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PeakProductivity/apps66-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "game-audio",
+    "fsb",
+    "wwise",
+    "subtitles",
+    "lufs",
+    "amazon-flat-file",
+    "apps66"
+  ]
+}
