@@ -1,6 +1,6 @@
 {
   "name": "apps66-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency MCP stdio-to-Streamable-HTTP bridge for the Apps66 read-only file & media inspection MCP server.",
   "type": "module",
   "license": "MIT",

@@ -19,13 +19,37 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Verify package.json, server.json, and tag version parity
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8")).version;
+            const srv = JSON.parse(fs.readFileSync("server.json", "utf8")).version;
+            if (pkg !== srv) {
+              console.error(`Version mismatch: package.json=${pkg}, server.json=${srv}`);
+              process.exit(1);
+            }
+            const ref = process.env.GITHUB_REF || "";
+            if (ref.startsWith("refs/tags/v")) {
+              const tag = (process.env.GITHUB_REF_NAME || "").replace(/^v/, "");
+              if (tag !== srv) {
+                console.error(`Tag mismatch: tag=${tag}, server.json=${srv}`);
+                process.exit(1);
+              }
+            }
+            console.log(`Version verified: ${srv}`);
+          '
 
       - name: Verify live remote endpoint before publishing
         run: |
-          curl -fsSL -X POST https://apps66.com/api/mcp \
+          resp=$(curl -fsSL -X POST https://apps66.com/api/mcp \
             -H "Content-Type: application/json" \
             -H "Accept: application/json, text/event-stream" \
-            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | grep -q "inspect_game_audio_header"
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}')
+          printf '%s\n' "$resp" | grep -q "inspect_game_audio_header"
 
       - name: Install and verify mcp-publisher
         run: |

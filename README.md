@@ -3,6 +3,7 @@
 Zero-dependency **Model Context Protocol (MCP)** stdio-to-Streamable-HTTP bridge and registry manifest for the read-only remote MCP server at `https://apps66.com/api/mcp`.
 
 - **Remote Streamable HTTP Endpoint:** `https://apps66.com/api/mcp`
+- **Well-Known Discovery Manifest:** `https://apps66.com/.well-known/mcp.json`
 - **Documentation & Schema Reference:** https://apps66.com/mcp
 - **Protocol Versions:** `2025-06-18`, `2025-03-26`, `2024-11-05`
 - **No API Key Required:** Requests are forwarded to the stateless remote endpoint over HTTPS. For offline or local-only file inspection without remote requests, run the browser-local tools or open-source CLI repositories directly.

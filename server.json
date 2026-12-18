@@ -3,7 +3,7 @@
   "name": "io.github.PeakProductivity/apps66-tools",
   "title": "Apps66 File & Media Inspector Tools",
   "description": "Stateless MCP tools for game audio headers, subtitle QC, LUFS loudness, and Amazon flat files.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apps66.com/mcp",
   "repository": {
     "url": "https://github.com/PeakProductivity/apps66-mcp",
