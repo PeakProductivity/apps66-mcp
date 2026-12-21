@@ -76,6 +76,12 @@ Environment variables:
 npm test
 ```
 
+## Glama MCP Server Listing
+
+[![PeakProductivity/apps66-mcp MCP server](https://glama.ai/mcp/servers/PeakProductivity/apps66-mcp/badges/score.svg)](https://glama.ai/mcp/servers/PeakProductivity/apps66-mcp)
+
+Browse the server's tool definitions, view the quality score, or test the endpoint interactively using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/PeakProductivity/apps66-mcp).
+
 ## License
 
 [MIT](./LICENSE)
