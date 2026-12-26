@@ -3,10 +3,11 @@
 Zero-dependency **Model Context Protocol (MCP)** stdio-to-Streamable-HTTP bridge and registry manifest for the read-only remote MCP server at `https://apps66.com/api/mcp`.
 
 - **Remote Streamable HTTP Endpoint:** `https://apps66.com/api/mcp`
+- **SEP-1649 Server Card:** `https://apps66.com/.well-known/mcp/server-card.json`
 - **Well-Known Discovery Manifest:** `https://apps66.com/.well-known/mcp.json`
 - **Documentation & Schema Reference:** https://apps66.com/mcp
 - **Protocol Versions:** `2025-06-18`, `2025-03-26`, `2024-11-05`
-- **No API Key Required:** Requests are forwarded to the stateless remote endpoint over HTTPS. For offline or local-only file inspection without remote requests, run the browser-local tools or open-source CLI repositories directly.
+- **No API Key Required:** Requests are forwarded to the stateless remote endpoint over HTTPS (inputs are not stored; anonymized operational telemetry logs only method/tool metadata and a weekly-salted caller hash). On the companion web tools, the 512 KiB Game Audio Header X-Ray and browser-local utilities run locally; full Pro unlocks are available via a $4.99 7-Day Pass, a $79 1-Year Studio Pass (one-time, auto-expires, zero renewal), or $9/mo / $79/yr Pro.
 
 ## Included Tools (5, All Read-Only)
 
